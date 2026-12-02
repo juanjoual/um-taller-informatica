@@ -304,7 +304,7 @@ jobs:
             .hero .bar {{ width: 72px; height: 5px; border-radius: 3px; background: var(--sol); margin: 26px 0 18px; }}
             .hero .count {{ margin: 0; font-size: 20px; font-weight: 600; opacity: .9; }}
 
-            .wrap {{ max-width: 1160px; margin: 0 auto; }}
+            .wrap {{ max-width: 1360px; margin: 0 auto; }}
             main {{ padding: 0 24px; margin-top: -64px; position: relative; z-index: 2; }}
 
             /* Grupos y rejilla */
@@ -314,7 +314,7 @@ jobs:
               text-transform: uppercase; color: var(--azul);
             }}
             .group:first-child .folder {{ color: #fff; }}
-            .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 28px; }}
+            .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 24px; }}  /* hasta 4 columnas */
 
             /* Tarjetas */
             .card {{
