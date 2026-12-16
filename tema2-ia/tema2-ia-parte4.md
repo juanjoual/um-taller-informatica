@@ -27,7 +27,7 @@ footer: 'Taller de Informática · Universidad de Mayores · UAL'
 
 Taller de Informática · Tema 2
 
-# Inteligencia artificial, sin miedo y con cabeza
+# Inteligencia artificial
 
 ## Parte 4 · Los riesgos, y cómo defendernos
 
@@ -43,7 +43,7 @@ Universidad de Mayores · Universidad de Almería
 <div class="tarjeta sol"><span class="ico">🎙️</span><b>3 · La voz clonada</b>Llamadas con la voz de un familiar</div>
 <div class="tarjeta tinta"><span class="ico">🎣</span><b>4 · Estafas con IA</b>Las de siempre, mejor disfrazadas</div>
 <div class="tarjeta"><span class="ico">⚖️</span><b>5 · Prejuicios</b>Aprende los nuestros</div>
-<div class="tarjeta sol"><span class="ico">🤗</span><b>6 · Siempre amable</b>Te da la razón en todo</div>
+<div class="tarjeta sol"><span class="ico">🤗</span><b>6 · Siempre amable</b>Os da la razón en todo</div>
 <div class="tarjeta tinta"><span class="ico">🗄️</span><b>7 · Lo que le contamos</b>Se guarda, y a veces lo lee alguien</div>
 <div class="tarjeta velo"><span class="ico">➕</span><b>Y otros</b>Para pensar, al final</div>
 </div>
@@ -77,7 +77,7 @@ Universidad de Mayores · Universidad de Almería
 <div class="tarjeta"><span class="dato">31&nbsp;%</span><br>citaban mal: fuentes que faltan o que no dicen eso</div>
 <div class="tarjeta sol"><span class="dato">20&nbsp;%</span><br>tenían datos inventados o anticuados</div>
 </div>
-<div class="aviso">🔗 Buscar ayuda, pero no lo arregla: abrid el enlace y comprobad que dice lo que la IA dice que dice.</div>
+<div class="aviso">🔗 Que busque en internet ayuda, pero no lo arregla todo: abrid el enlace y comprobad que dice lo que la IA dice que dice.</div>
 <div class="credito">Estudio de 22 radiotelevisiones públicas de 18 países, coordinado por la UER y la BBC · octubre de 2025</div>
 
 ---
@@ -124,10 +124,10 @@ Levantad la mano: sí o no.
 
 # Cómo no caer en una alucinación
 
-1. **Pide las fuentes**… y ábrelas tú
-2. Usa el **modo que busca en internet**… y **abre los enlaces**
-3. **Compara** con otra IA o con otra fuente
-4. **Salud, dinero o leyes**: confírmalo con una persona
+1. **Pedid las fuentes**… y abridlas vosotros
+2. Usad el **modo que busca en internet**… y **abrid los enlaces**
+3. **Comparad** con otra IA o con otra fuente
+4. **Salud, dinero o leyes**: confirmadlo con una persona
 
 ---
 
@@ -154,7 +154,6 @@ Levantad la mano: sí o no.
 <figure class="foto"><img src="img/fotos/real-paisaje.jpg" style="height:265px"><figcaption><span class="ok">B</span></figcaption></figure>
 </div>
 <div class="aviso">✋ ¿Cuál es la foto de verdad? Votad: A o B.</div>
-<div class="credito">Fotos: Apple Image Playground (CC0) · Martyn Thompson (CC BY-SA 2.5) · Wikimedia Commons</div>
 
 ---
 
@@ -165,7 +164,6 @@ Levantad la mano: sí o no.
 <figure class="foto"><img src="img/fotos/ia-comida.jpg" style="height:265px"><figcaption><span class="ok">B</span></figcaption></figure>
 </div>
 <div class="aviso">✋ Más difícil: ¿cuál es la de verdad?</div>
-<div class="credito">Fotos: Zainakil (CC BY-SA 4.0) · Dennis Sylvester Hurd, generada con IA (CC0) · Wikimedia Commons</div>
 
 ---
 
@@ -180,7 +178,8 @@ Levantad la mano: sí o no.
 <div class="tarjeta tinta"><span class="ico">🪞</span><b>Luces</b>Sombras y reflejos raros</div>
 <div class="tarjeta alerta"><span class="ico">✨</span><b>Perfección</b>Todo demasiado bonito</div>
 </div>
-<div class="aviso">⚠️ Cada año hay menos pistas: no te fíes solo de tus ojos. Mira <strong>quién</strong> la publica.</div>
+<div class="aviso">⚠️ Cada año hay menos pistas: no os fiéis solo de vuestros ojos. Mirad <strong>quién</strong> la publica.</div>
+<div class="credito">Fotos: 1A, Apple Image Playground (CC0) · 1B, Martyn Thompson (CC BY-SA 2.5) · 2A, Zainakil (CC BY-SA 4.0) · 2B, Dennis Sylvester Hurd (CC0) · Wikimedia Commons</div>
 
 ---
 
@@ -227,9 +226,9 @@ Levantad la mano: sí o no.
 
 <div class="dos" style="align-items:center">
 <div class="tarjeta alerta"><span class="dato">3 segundos</span><br>En una prueba de la empresa de seguridad McAfee, tres segundos de audio bastaron para una copia con un 85&nbsp;% de parecido.</div>
-<div class="tarjeta"><span class="ico">🎧</span><b>¿De dónde la sacan?</b><ul><li>Vídeos en redes sociales</li><li>Notas de voz reenviadas</li><li>La <strong>doble llamada</strong>: te llaman para grabarte y luego llaman a tu familia con tu voz</li></ul></div>
+<div class="tarjeta"><span class="ico">🎧</span><b>¿De dónde la sacan?</b><ul><li>Vídeos en redes sociales</li><li>Notas de voz reenviadas</li><li>La <strong>doble llamada</strong>: os llaman para grabaros y luego llaman a vuestra familia con vuestra voz</li></ul></div>
 </div>
-<div class="aviso">📞 Si en una llamada nadie habla, u oyes tu propia voz como un eco, cuelga.</div>
+<div class="aviso">📞 Si en una llamada nadie habla, u oís vuestra propia voz como un eco, colgad.</div>
 
 ---
 
@@ -250,7 +249,7 @@ Pensadlo un momento.
 <div class="tarjeta tinta"><span class="ico">✅</span><b>Le salió bien · caso del 017</b>Un audio con la voz de su hija le pide dinero. Antes de pagar, la llama al número de siempre: no era ella.</div>
 <div class="tarjeta alerta"><span class="ico">⚠️</span><b>Casi le sale mal · La Rioja</b>Su «hija» tiene el móvil roto. Llama al número del mensaje… y oye su voz, clonada. La Guardia Civil recuperó casi 10.000&nbsp;€.</div>
 </div>
-<div class="aviso">📞 Comprueba siempre en el número de siempre, nunca en el del mensaje.</div>
+<div class="aviso">📞 Comprobadlo siempre en el número de siempre, nunca en el del mensaje.</div>
 
 ---
 
@@ -265,7 +264,7 @@ Pensadlo un momento.
 <div class="tarjeta sol"><span class="ico">🤫</span><b>Secreto</b>«No se lo digas a nadie»</div>
 <div class="tarjeta tinta"><span class="ico">📱</span><b>Canal nuevo</b>Otro número, otra app</div>
 </div>
-<div class="aviso">🚦 Si se juntan dos: <strong>cuelga y llama tú</strong> al número de siempre.</div>
+<div class="aviso">🚦 Si se juntan dos: <strong>colgad y llamad vosotros</strong> al número de siempre.</div>
 
 ---
 
@@ -287,7 +286,7 @@ Pensadlo un momento.
 
 <div class="rejilla-4">
 <div class="tarjeta alerta"><span class="ico">✉️</span><b>Sin faltas</b>Correos y SMS perfectos: esa pista ya no sirve</div>
-<div class="tarjeta"><span class="ico">🏦</span><b>Falso banco</b>Un «asistente» que te pide claves</div>
+<div class="tarjeta"><span class="ico">🏦</span><b>Falso banco</b>Un «asistente» que os pide claves</div>
 <div class="tarjeta sol"><span class="ico">📲</span><b>Apps falsas</b>«ChatGPT gratis» que cobra o roba datos</div>
 <div class="tarjeta tinta"><span class="ico">💘</span><b>Perfiles falsos</b>Amores e inversiones de mentira</div>
 </div>
@@ -318,7 +317,7 @@ Pensadlo un momento.
 <div class="tarjeta alerta"><b>C · Estafa</b>Prisa y un número que no es el del banco</div>
 <div class="tarjeta alerta"><b>D · Estafa</b>Número nuevo y dinero: la del hijo en apuros</div>
 </div>
-<div class="aviso">📞 Ante la duda, llama tú al banco o a tu familiar, al número de siempre.</div>
+<div class="aviso">📞 Ante la duda, llamad vosotros al banco o a vuestro familiar, al número de siempre.</div>
 
 ---
 
@@ -334,25 +333,25 @@ Contad vuestro caso: ¿qué os hizo sospechar?
 
 # ¿Cómo lo compruebo?
 
-1. **Busca la foto** con Google Lens
-2. Mira si lo cuentan **varios medios** distintos o la **web oficial**
-3. Pregunta a la IA **«¿de dónde sacas eso?»** y abre los enlaces
-4. **Pregunta** a alguien de confianza o llama al **017**
+1. **Buscad la foto** con Google Lens
+2. Mirad si lo cuentan **varios medios** distintos o la **web oficial**
+3. Preguntad a la IA **«¿de dónde sacas eso?»** y abrid los enlaces
+4. **Preguntad** a alguien de confianza o llamad al **017**
 
 ---
 
 # Google Lens: ¿de dónde sale esta foto?
 
 <div class="cadena">
-<div class="tarjeta"><span class="ico">📱</span><b>1 · Abre</b>la app de Google</div>
+<div class="tarjeta"><span class="ico">📱</span><b>1 · Abrid</b>la app de Google</div>
 <div class="flecha">➜</div>
-<div class="tarjeta sol"><span class="ico">📷</span><b>2 · Pulsa</b>el icono de la cámara</div>
+<div class="tarjeta sol"><span class="ico">📷</span><b>2 · Pulsad</b>el icono de la cámara</div>
 <div class="flecha">➜</div>
-<div class="tarjeta tinta"><span class="ico">🖼️</span><b>3 · Elige</b>la foto o una captura</div>
+<div class="tarjeta tinta"><span class="ico">🖼️</span><b>3 · Elegid</b>la foto o una captura</div>
 <div class="flecha">➜</div>
-<div class="tarjeta alerta"><span class="ico">🔎</span><b>4 · Mira</b>dónde más aparece</div>
+<div class="tarjeta alerta"><span class="ico">🔎</span><b>4 · Mirad</b>dónde más aparece</div>
 </div>
-<div class="aviso">💡 Si la foto «de hoy» ya salía hace años, o solo aparece en webs raras, desconfía.</div>
+<div class="aviso">💡 Si la foto «de hoy» ya salía hace años, o solo aparece en webs raras, desconfiad.</div>
 
 ---
 
@@ -401,7 +400,7 @@ Contad vuestro caso: ¿qué os hizo sospechar?
 
 <!-- _class: pregunta -->
 
-# Pausa, piensa, comprueba
+# Parad, pensad, comprobad
 
 Antes de creer, de compartir o de pagar.
 
@@ -466,8 +465,8 @@ Y luego: «una persona experta en informática». ¿Qué edad tienen? ¿Hombre o
 
 <div class="rejilla-3">
 <div class="tarjeta"><span class="ico">🕰️</span><b>Siempre disponible</b>A cualquier hora y sin prisa. Hay apps de «compañía» hechas para charlar cada día.</div>
-<div class="tarjeta sol"><span class="ico">👍</span><b>Te da la razón</b>Aprendió que nos gusta que nos den la razón.</div>
-<div class="tarjeta alerta"><span class="ico">🤖</span><b>No es una persona</b>No siente ni se preocupa por ti, aunque lo parezca.</div>
+<div class="tarjeta sol"><span class="ico">👍</span><b>Os da la razón</b>Aprendió que nos gusta que nos den la razón.</div>
+<div class="tarjeta alerta"><span class="ico">🤖</span><b>No es una persona</b>No siente ni se preocupa por vosotros, aunque lo parezca.</div>
 </div>
 
 ---
@@ -484,7 +483,7 @@ Y luego: «una persona experta en informática». ¿Qué edad tienen? ¿Hombre o
 </div>
 <div class="tarjeta alerta"><span class="ico">⚠️</span><b>Pasó de verdad</b>En abril de 2025, OpenAI retiró una actualización de ChatGPT porque daba la razón en todo.</div>
 </div>
-<div class="aviso">💡 Pídele: «Dime también lo que no me gustaría oír».</div>
+<div class="aviso">💡 Pedidle: «Dime también lo que no me gustaría oír».</div>
 
 ---
 
@@ -502,9 +501,9 @@ Si alguien lo está pasando mal, lo primero es hablar con una persona.
 # Riesgo 7 · Lo que le contamos
 
 <div class="rejilla-3">
-<div class="tarjeta"><span class="ico">🗄️</span><b>Se guarda</b>Con la cuenta personal, Gemini guarda las conversaciones en tu cuenta: 18 meses, si no lo cambias.</div>
-<div class="tarjeta sol"><span class="ico">👀</span><b>Lo leen personas</b>Revisores de Google leen algunas para mejorar la IA. Esas se guardan hasta 3 años, aunque las borres.</div>
-<div class="tarjeta alerta"><span class="ico">🧠</span><b>Aprende de ti</b>Si no quitas la casilla, tus conversaciones sirven para entrenar la IA.</div>
+<div class="tarjeta"><span class="ico">🗄️</span><b>Se guarda</b>Con la cuenta personal, Gemini guarda las conversaciones en vuestra cuenta: 18 meses, si no lo cambiáis.</div>
+<div class="tarjeta sol"><span class="ico">👀</span><b>Lo leen personas</b>Revisores de Google leen algunas para mejorar la IA. Esas se guardan hasta 3 años, aunque las borréis.</div>
+<div class="tarjeta alerta"><span class="ico">🧠</span><b>Aprende de vosotros</b>Si no quitáis la casilla, vuestras conversaciones sirven para entrenar la IA.</div>
 </div>
 <div class="aviso">🎓 Con la cuenta de la UAL, no: nadie las revisa ni se usan para entrenar la IA.</div>
 <div class="credito">Fuentes: Centro de Privacidad de las Aplicaciones de Gemini (14 de diciembre de 2026) · Centro de privacidad de Google Workspace (10 de diciembre de 2026)</div>
@@ -514,17 +513,17 @@ Si alguien lo está pasando mal, lo primero es hablar con una persona.
 <!-- _class: riesgo -->
 <!-- _header: 'Tema 2 · Inteligencia artificial · Parte 4 · Riesgos' -->
 
-# Lo que no le contarías a un desconocido
+# Lo que no le contaríais a un desconocido
 
 <div class="rejilla-3 compacta">
 <div class="tarjeta"><span class="ico">🪪</span><b>DNI y pasaporte</b>Ni el número ni la foto</div>
 <div class="tarjeta sol"><span class="ico">💳</span><b>El banco</b>Tarjetas, cuentas y movimientos</div>
-<div class="tarjeta tinta"><span class="ico">🔑</span><b>Contraseñas</b>Ni códigos que te lleguen por SMS</div>
-<div class="tarjeta"><span class="ico">🩺</span><b>Informes médicos</b>Con tu nombre o el de otro</div>
+<div class="tarjeta tinta"><span class="ico">🔑</span><b>Contraseñas</b>Ni códigos que os lleguen por SMS</div>
+<div class="tarjeta"><span class="ico">🩺</span><b>Informes médicos</b>Con vuestro nombre o el de otro</div>
 <div class="tarjeta sol"><span class="ico">👨‍👩‍👧</span><b>Los demás</b>Datos y fotos de otros, sin su permiso</div>
-<div class="tarjeta tinta"><span class="ico">🏠</span><b>Tu casa</b>Dónde vives y cuándo no estás</div>
+<div class="tarjeta tinta"><span class="ico">🏠</span><b>Vuestra casa</b>Dónde vivís y cuándo no estáis</div>
 </div>
-<div class="aviso">✂️ ¿Una carta con datos? Tacha antes el nombre, el DNI y los números.</div>
+<div class="aviso">✂️ ¿Una carta con datos? Tachad antes el nombre, el DNI y los números.</div>
 
 ---
 
@@ -539,14 +538,14 @@ Lo dice el propio Google, en su página de privacidad de Gemini.
 <!-- _class: riesgo -->
 <!-- _header: 'Tema 2 · Inteligencia artificial · Parte 4 · Riesgos' -->
 
-# Tus ajustes, en tu mano
+# Vuestros ajustes, en vuestra mano
 
 <div class="rejilla-3">
-<div class="tarjeta"><span class="ico">📜</span><b>Historial</b>En <strong>Ajustes › Historial de Gemini</strong>: desactívalo o quita la casilla de entrenar la IA.</div>
+<div class="tarjeta"><span class="ico">📜</span><b>Historial</b>En <strong>Ajustes › Historial de Gemini</strong>: desactivadlo o quitad la casilla de entrenar la IA.</div>
 <div class="tarjeta sol"><span class="ico">🕶️</span><b>Temporal</b>«Conversación temporal», junto a «Nueva conversación»: no queda guardada ni entrena la IA.</div>
 <div class="tarjeta tinta"><span class="ico">🗑️</span><b>Borrar</b>En <strong>Historial de Gemini</strong>: una conversación, un día o todo.</div>
 </div>
-<div class="aviso">🧠 Lo que recuerda de ti, en <strong>Ajustes › Contexto personal</strong>. Todo esto, solo con la cuenta personal.</div>
+<div class="aviso">🧠 Lo que recuerda de vosotros, en <strong>Ajustes › Contexto personal</strong>. Todo esto, solo con la cuenta personal.</div>
 <div class="credito">Fuente: Ayuda de Gemini, «Gestionar y eliminar tu historial», 16 de diciembre de 2026</div>
 
 ---
@@ -561,9 +560,9 @@ Lo dice el propio Google, en su página de privacidad de Gemini.
 | | Cuenta de la UAL | Cuenta personal |
 | --- | --- | --- |
 | ¿La leen personas? | **No** | Algunas, sí |
-| ¿Entrena la IA? | **No** | Sí, si no quitas la casilla |
-| ¿Cuánto la guarda? | Lo que decida la UAL | 18 meses, si no lo cambias |
-| Conversación temporal | No hay | Sí |
+| ¿Entrena la IA? | **No** | Sí, si no quitáis la casilla |
+| ¿Cuánto la guarda? | Lo que decida la UAL | 18 meses, si no lo cambiáis |
+| Conversación temporal | Solo si la UAL la activa | Sí |
 
 </div>
 
@@ -609,7 +608,7 @@ Lo dice el propio Google, en su página de privacidad de Gemini.
 # Ejercicio final: ¿verdadero o falso?
 
 1. Si la IA lo dice con seguridad, es verdad
-2. Con unos segundos de tu voz se puede copiar
+2. Con unos segundos de vuestra voz se puede copiar
 3. Un correo sin faltas de ortografía es de fiar
 4. Bizum urgente desde un número nuevo: cuelgo y llamo yo
 5. La IA aprende también nuestros prejuicios
@@ -622,7 +621,7 @@ Lo dice el propio Google, en su página de privacidad de Gemini.
 1. ❌ **Falso**: el tono seguro no dice nada de la verdad
 2. ✅ **Verdadero**: bastan unos segundos
 3. ❌ **Falso**: la IA ya escribe sin faltas
-4. ✅ **Verdadero**: y pide la palabra clave
+4. ✅ **Verdadero**: y pedid la palabra clave
 5. ✅ **Verdadero**: aprende de nuestros ejemplos
 6. ✅ **Verdadero**: algunas las leen revisores; con la cuenta de la UAL, no
 
@@ -634,7 +633,7 @@ Lo dice el propio Google, en su página de privacidad de Gemini.
 # Si ya ha pasado
 
 <div class="rejilla-3">
-<div class="tarjeta alerta"><span class="ico">🏦</span><b>1 · El banco</b>Llama enseguida para bloquear la tarjeta o el pago.</div>
+<div class="tarjeta alerta"><span class="ico">🏦</span><b>1 · El banco</b>Llamad enseguida para bloquear la tarjeta o el pago.</div>
 <div class="tarjeta"><span class="ico">👮</span><b>2 · Denuncia</b>En la Policía o la Guardia Civil, con las capturas.</div>
 <div class="tarjeta sol"><span class="ico">📞</span><b>3 · El 017</b>Línea de ayuda del INCIBE, gratuita y confidencial.</div>
 </div>
@@ -650,10 +649,10 @@ Lo dice el propio Google, en su página de privacidad de Gemini.
 
 1. **Se inventa cosas**, también cuando busca: abrid los enlaces
 2. Ver u oír **ya no es creer**: fotos, vídeos y voces se falsifican
-3. **Prisa + dinero**: cuelga, llama tú y pide la **palabra clave**
+3. **Prisa + dinero**: colgad, llamad vosotros y pedid la **palabra clave**
 4. Una cara que sale en muchas webs con otros nombres: **perfil falso**
 5. A la IA, **nada confidencial**: la cuenta de la UAL es la más privada
-6. Ante la duda: **pausa, piensa, comprueba**
+6. Ante la duda: **parad, pensad, comprobad**
 
 ---
 
@@ -665,6 +664,6 @@ Tema 2 · Inteligencia artificial
 
 # ¡Gracias!
 
-## En el tema 3: la nube, sin misterio
+## En el tema 3: la nube
 
 **Para casa:** acordad la palabra clave en la próxima comida familiar.

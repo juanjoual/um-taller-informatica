@@ -4,7 +4,7 @@ theme: ual
 lang: es
 size: 16:9
 paginate: true
-title: Tema 3 · La nube, sin misterio
+title: Tema 3 · La nube
 description: Universidad de Mayores · Universidad de Almería · Taller de Informática
 header: 'Tema 3 · La nube'
 footer: 'Taller de Informática · Universidad de Mayores · UAL'
@@ -52,7 +52,7 @@ table.servicios img { height: 28px; vertical-align: -5px; margin-right: 8px; }
 
 Taller de Informática · Tema 3
 
-# La nube, sin misterio
+# La nube
 
 ## Qué es, vuestras fotos a salvo y los papeles de casa
 
@@ -228,14 +228,14 @@ Votad: sí, no o depende.
 # Lo que se borra en un sitio, se borra en todos
 
 <div class="cadena">
-<div class="tarjeta"><span class="ico">🗑️</span><b>Borráis en el móvil</b>«Para hacer sitio», borráis las fotos de 2019</div>
+<div class="tarjeta"><span class="ico">🗑️</span><b>Lo borráis</b>Del móvil, «para hacer sitio»: las fotos de 2019</div>
 <div class="flecha">➜</div>
-<div class="tarjeta"><span class="ico">☁️</span><b>Se borran en la nube</b>Y en la tableta, y en el ordenador</div>
+<div class="tarjeta"><span class="ico">☁️</span><b>Se va de la nube</b>Y de la tableta, y del ordenador</div>
 <div class="flecha">➜</div>
-<div class="tarjeta"><span class="ico">⏳</span><b>Van a la papelera</b>Google las guarda 60 días; Apple, 30. Después, adiós</div>
+<div class="tarjeta"><span class="ico">⏳</span><b>A la papelera</b>Google las guarda 60 días; Apple, 30. Después, adiós</div>
 </div>
 
-> Para hacer sitio en el móvil **no se borra**: se usa «Liberar espacio». Lo vemos en el bloque de las fotos.
+> Para hacer sitio en el móvil **no se borra**: se usa «Liberar espacio».
 
 ---
 
@@ -266,8 +266,8 @@ Votad: sí, no o depende.
 <tr><th></th><th>Gratis</th><th>Va unido a…</th></tr>
 <tr><td><img src="img/logo-google.png">Google</td><td>15 GB</td><td>Gmail, Google Fotos y Drive, todo junto</td></tr>
 <tr><td><img src="img/logo-apple.png">Apple · iCloud</td><td>5 GB</td><td>Fotos, copia del iPhone, iCloud Drive</td></tr>
-<tr><td>🪟 Microsoft · OneDrive</td><td>5 GB</td><td>Outlook, Word y Windows</td></tr>
-<tr><td>🎓 Cuenta de la UAL</td><td>El que da la UAL</td><td>Drive y OneDrive de clase</td></tr>
+<tr><td><img src="img/logo-microsoft.png">Microsoft · OneDrive</td><td>5 GB</td><td>Outlook, Word y Windows</td></tr>
+<tr><td><img src="img/logo-ual.png">Cuenta de la UAL</td><td>150 GB</td><td>Drive. Y otros 150 GB en OneDrive. Para clase</td></tr>
 </table>
 <div class="aviso">🧩 En Google los 15 GB se reparten: si el correo ocupa mucho, quedan menos para fotos.</div>
 
@@ -280,14 +280,14 @@ Votad: sí, no o depende.
 <ol>
 <li>Fotos: <strong>Google Fotos</strong></li>
 <li>Papeles: <strong>Google Drive</strong></li>
-<li>Contactos: <strong>tu cuenta de Google</strong></li>
+<li>Contactos: <strong>la cuenta de Google</strong></li>
 <li>WhatsApp: copia en <strong>Google Drive</strong></li>
 </ol></div>
 <div class="tarjeta ios"><div class="sistema"><img src="img/logo-apple.png">iPhone</div>
 <ol>
 <li>Fotos: <strong>Fotos de iCloud</strong></li>
 <li>Papeles: <strong>iCloud Drive</strong> (app Archivos)</li>
-<li>Contactos: <strong>tu cuenta de Apple</strong></li>
+<li>Contactos: <strong>la cuenta de Apple</strong></li>
 <li>WhatsApp: copia en <strong>iCloud</strong></li>
 </ol></div>
 </div>
@@ -345,7 +345,7 @@ Votad: sí, no o depende.
 </div>
 </div>
 
-> Google y Apple **no borran** vuestras fotos por estar lleno: solo dejan de hacer copia. Mirad el espacio siempre desde **Ajustes**, nunca desde un enlace.
+> Google y Apple **no borran** vuestras fotos de un día para otro: dejan de hacer copia. Mirad el espacio desde **Ajustes**, nunca desde un enlace.
 
 ---
 
@@ -362,15 +362,15 @@ Primero en la memoria del móvil, luego en la nube.
 <div class="dos">
 <div class="tarjeta and"><div class="sistema"><img src="img/logo-android.png">Android</div>
 <ol>
-<li>Abre <strong>Ajustes</strong></li>
-<li>Busca <strong>almacenamiento</strong></li>
-<li>Mira cuánto está ocupado y qué ocupa más</li>
+<li>Abrid <strong>Ajustes</strong></li>
+<li>Buscad <strong>almacenamiento</strong></li>
+<li>Mirad cuánto está ocupado y qué ocupa más</li>
 </ol></div>
 <div class="tarjeta ios"><div class="sistema"><img src="img/logo-apple.png">iPhone</div>
 <ol>
-<li>Abre <strong>Ajustes</strong> <span class="ruta">›</span> <strong>General</strong></li>
-<li>Toca <strong>Almacenamiento del iPhone</strong></li>
-<li>Mira cuánto está ocupado y qué ocupa más</li>
+<li>Abrid <strong>Ajustes</strong> <span class="ruta">›</span> <strong>General</strong></li>
+<li>Tocad <strong>Almacenamiento del iPhone</strong></li>
+<li>Mirad cuánto está ocupado y qué ocupa más</li>
 </ol></div>
 </div>
 <div class="aviso">🔎 Si no lo encontráis, usad la lupa de Ajustes, como en el tema 1.</div>
@@ -382,15 +382,15 @@ Primero en la memoria del móvil, luego en la nube.
 <div class="dos">
 <div class="tarjeta and"><div class="sistema"><img src="img/logo-android.png">Android</div>
 <ol>
-<li>Abre <strong>Google Fotos</strong> o <strong>Drive</strong></li>
-<li>Toca <strong>tu foto</strong>, arriba a la derecha</li>
-<li>Lee «… de 15 GB usados»</li>
+<li>Abrid <strong>Google Fotos</strong> o <strong>Drive</strong></li>
+<li>Tocad <strong>vuestra foto</strong>, arriba a la derecha</li>
+<li>Leed «… de 15 GB usados»</li>
 </ol></div>
 <div class="tarjeta ios"><div class="sistema"><img src="img/logo-apple.png">iPhone</div>
 <ol>
-<li>Abre <strong>Ajustes</strong></li>
-<li>Toca <strong>tu nombre</strong>, arriba</li>
-<li>Toca <strong>iCloud</strong> y mira la barra de colores</li>
+<li>Abrid <strong>Ajustes</strong></li>
+<li>Tocad <strong>vuestro nombre</strong>, arriba</li>
+<li>Tocad <strong>iCloud</strong> y mirad la barra de colores</li>
 </ol></div>
 </div>
 <div class="aviso">✍️ Apuntadlo en la ficha: lo volveremos a mirar al final del tema.</div>
@@ -455,15 +455,15 @@ Primero en la memoria del móvil, luego en la nube.
 <div class="dos">
 <div class="tarjeta and"><div class="sistema"><img src="img/logo-android.png">Android</div>
 <ol>
-<li>Abre <strong>Google Fotos</strong></li>
-<li>Toca <strong>tu foto</strong>, arriba a la derecha</li>
-<li>Toca <strong>Activar copia de seguridad</strong></li>
+<li>Abrid <strong>Google Fotos</strong></li>
+<li>Tocad <strong>vuestra foto</strong>, arriba a la derecha</li>
+<li>Tocad <strong>Activar copia de seguridad</strong></li>
 </ol></div>
 <div class="tarjeta ios"><div class="sistema"><img src="img/logo-apple.png">iPhone</div>
 <ol>
-<li>Abre <strong>Ajustes</strong> <span class="ruta">›</span> <strong>tu nombre</strong></li>
-<li>Toca <strong>iCloud</strong> <span class="ruta">›</span> <strong>Fotos</strong></li>
-<li>Activa <strong>Sincronizar este iPhone</strong></li>
+<li>Abrid <strong>Ajustes</strong> <span class="ruta">›</span> <strong>vuestro nombre</strong></li>
+<li>Tocad <strong>iCloud</strong> <span class="ruta">›</span> <strong>Fotos</strong></li>
+<li>Activad <strong>Sincronizar este iPhone</strong></li>
 </ol></div>
 </div>
 <div class="aviso">📶 La primera copia tarda: dejad el móvil enchufado y con wifi una noche.</div>
@@ -495,14 +495,14 @@ Primero en la memoria del móvil, luego en la nube.
 <div class="dos">
 <div class="tarjeta and"><div class="sistema"><img src="img/logo-android.png">Android</div>
 <ol>
-<li>En <strong>Google Fotos</strong>, toca <strong>tu foto</strong></li>
-<li>Toca <strong>Liberar espacio</strong></li>
-<li>Borra del móvil <strong>solo lo que ya tiene copia</strong></li>
+<li>En <strong>Google Fotos</strong>, tocad <strong>vuestra foto</strong></li>
+<li>Tocad <strong>Liberar espacio</strong></li>
+<li>Se borra del móvil <strong>solo lo que ya tiene copia</strong></li>
 </ol></div>
 <div class="tarjeta ios"><div class="sistema"><img src="img/logo-apple.png">iPhone</div>
 <ol>
-<li>Abre <strong>Ajustes</strong> <span class="ruta">›</span> <strong>Fotos</strong></li>
-<li>Elige <strong>Optimizar almacenamiento</strong></li>
+<li>Abrid <strong>Ajustes</strong> <span class="ruta">›</span> <strong>Apps</strong> <span class="ruta">›</span> <strong>Fotos</strong></li>
+<li>Elegid <strong>Optimizar almacenamiento</strong></li>
 <li>El iPhone guarda versiones ligeras y las grandes, en iCloud</li>
 </ol></div>
 </div>
@@ -649,7 +649,7 @@ Probad ahora, bajando con el dedo. Que alguien cuente el tiempo.
 <div class="tarjeta sol"><span class="ico">🎞️</span><b>Vídeos con música</b>Juntan las fotos de un viaje o de una persona en un vídeo corto</div>
 <div class="tarjeta tinta"><span class="ico">🖼️</span><b>Collages</b>Varias fotos en una, lista para mandar por WhatsApp</div>
 </div>
-<div class="aviso">🎁 Un vídeo de recuerdos del nieto es un regalo estupendo para los abuelos… o para los nietos.</div>
+<div class="aviso">🎁 Un vídeo de recuerdos de la familia es un regalo estupendo para los nietos.</div>
 
 ---
 
@@ -769,15 +769,15 @@ Probad ahora, bajando con el dedo. Que alguien cuente el tiempo.
 <div class="dos">
 <div class="tarjeta and"><div class="sistema"><img src="img/logo-android.png">Android</div>
 <ol>
-<li>Abre <strong>Google Drive</strong></li>
-<li>Toca el botón de la <strong>cámara</strong> o <strong>+ Nuevo</strong> <span class="ruta">›</span> <strong>Escanear</strong></li>
-<li>Haz la foto, recorta y <strong>Guardar</strong></li>
+<li>Abrid <strong>Google Drive</strong></li>
+<li>Tocad el botón de la <strong>cámara</strong> o <strong>+ Nuevo</strong> <span class="ruta">›</span> <strong>Escanear</strong></li>
+<li>Haced la foto, recortad y <strong>Guardar</strong></li>
 </ol></div>
 <div class="tarjeta ios"><div class="sistema"><img src="img/logo-apple.png">iPhone</div>
 <ol>
-<li>Abre <strong>Notas</strong> y crea una nota</li>
-<li>Toca el <strong>clip</strong> o la cámara <span class="ruta">›</span> <strong>Escanear documentos</strong></li>
-<li>Haz la foto y <strong>Guardar</strong></li>
+<li>Abrid <strong>Notas</strong> y cread una nota</li>
+<li>Tocad el <strong>clip</strong> o la cámara <span class="ruta">›</span> <strong>Escanear documentos</strong></li>
+<li>Haced la foto y <strong>Guardar</strong></li>
 </ol></div>
 </div>
 <div class="aviso">📄 Sale un <strong>PDF</strong>, recto y legible, mucho mejor que una foto. Poned el papel sobre una mesa oscura.</div>

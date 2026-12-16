@@ -48,7 +48,7 @@ footer: 'Taller de Informática · Universidad de Mayores · UAL'
 
 Taller de Informática · Tema 2
 
-# Inteligencia artificial, sin miedo y con cabeza
+# Inteligencia artificial
 
 ## Parte 2 · Modelos y manos a la obra
 
@@ -343,7 +343,7 @@ Abridla y mirad arriba, junto al nombre: suele poner cuál es y deja cambiarlo.
 <div class="barra"><span>GPT-6.1 Terra<small>Más rápido y barato · de octubre</small></span><span class="pista"><i style="width:73%"></i></span><span class="pc">51</span></div>
 <div class="barra"><span>GPT-6 Luna<small>El pequeño · el de la cuenta gratis</small></span><span class="pista"><i style="width:40%"></i></span><span class="pc">28</span></div>
 </div>
-<div class="aviso">🗓️ Astra 6.3 salió el 11 de diciembre, solo de pago; Sol, el 17 de noviembre; Terra, el 26 de octubre. Los nombres cambian cada pocas semanas.</div>
+<div class="aviso">🗓️ GPT-6.3 Astra salió el 11 de diciembre, solo de pago; Sol, el 17 de noviembre; Terra, el 26 de octubre. Los nombres cambian cada pocas semanas.</div>
 <div class="credito">Nota en el índice de Artificial Analysis (v5), con el máximo esfuerzo · 16 de diciembre de 2026</div>
 
 ---
@@ -708,7 +708,7 @@ Y preguntad: «¿Qué es esto? Explícamelo». ¿Ha acertado?
 2. Modelos **grandes y pequeños**, y pueden **pensar** antes de contestar
 3. Con la **cuenta de la UAL** tenéis gratis uno de los mejores del mundo
 4. **Una conversación para cada cosa**: el contexto importa
-5. Ve y oye: **una foto o vuestra voz** también son preguntas
+5. La IA ve y oye: **una foto o vuestra voz** también son preguntas
 6. Preguntar bien: **quién, qué, contexto y formato**
 
 ---

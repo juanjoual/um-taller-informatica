@@ -16,7 +16,7 @@ footer: 'Taller de Informática · Universidad de Mayores · UAL'
 
 Taller de Informática · Tema 2
 
-# Inteligencia artificial, sin miedo y con cabeza
+# Inteligencia artificial
 
 ## Parte 1 · Qué es la IA y cómo funciona
 

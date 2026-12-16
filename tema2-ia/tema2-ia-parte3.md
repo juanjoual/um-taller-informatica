@@ -37,7 +37,7 @@ footer: 'Taller de Informática · Universidad de Mayores · UAL'
 
 Taller de Informática · Tema 2
 
-# Inteligencia artificial, sin miedo y con cabeza
+# Inteligencia artificial
 
 ## Parte 3 · Vuestras fotos y vídeos, con Gemini
 
@@ -272,7 +272,7 @@ Las apps
 # Vídeo: ¿quién hace qué?
 
 <div class="rejilla-3 compacta">
-<div class="tarjeta sol"><span class="ico">🎞️</span><b>Gemini Omni</b>De Google, con sonido. Gratis en Google Vids: hasta 25 hasta el 31 de enero</div>
+<div class="tarjeta sol"><span class="ico">🎞️</span><b>Gemini Omni</b>De Google, con sonido. Gratis en Google Vids: 25 vídeos hasta el 31 de enero</div>
 <div class="tarjeta velo"><span class="ico">🚫</span><b>OpenAI · Sora</b>Cerró en marzo de 2026, a los seis meses. ChatGPT ya no hace vídeos</div>
 <div class="tarjeta alerta"><span class="ico">🇨🇳</span><b>Kling 4.0</b>De Kuaishou. App propia, con algunos vídeos gratis</div>
 <div class="tarjeta alerta"><span class="ico">🇨🇳</span><b>HappyWan</b>De Alibaba, de diciembre: de los mejores del mundo</div>
@@ -292,7 +292,7 @@ Las apps
 <div class="barra"><span>Gemini Omni Flash 1.2<small>Google · noviembre</small></span><span class="pista"><i style="width:59%;background:var(--ual)"></i></span><span class="pc">1148</span></div>
 <div class="barra"><span>Kling 4.0<small>Kuaishou · China</small></span><span class="pista"><i style="width:57%;background:var(--alerta)"></i></span><span class="pc">1143</span></div>
 </div>
-<div class="aviso">🇨🇳 En vídeo mandan las chinas. Google, la más fácil de usar aquí, va 12.ª.</div>
+<div class="aviso">🇨🇳 En vídeo mandan las chinas. Google, la más fácil: 12.º modelo, 4.ª empresa.</div>
 <div class="credito">Clasificación de texto a vídeo con sonido de Artificial Analysis (v2.1), un modelo por empresa · 16 de diciembre de 2026</div>
 
 ---
@@ -377,7 +377,7 @@ Las apps
 <div class="burbuja yo">Igual, pero al atardecer</div>
 <div class="burbuja yo">Añade abajo «Feliz Navidad, familia Martínez»</div>
 </div>
-<div class="tarjeta sol"><span class="ico">💬</span><b>Igual que una persona</b><br>Le vamos haciendo peticiones y pidiendo cambios. No hace falta empezar de cero, podéis seguir en la misma conversación.</div>
+<div class="tarjeta sol"><span class="ico">💬</span><b>Igual que una persona</b>Le vamos haciendo peticiones y pidiendo cambios. No hace falta empezar de cero, podéis seguir en la misma conversación.</div>
 </div>
 <div class="aviso">✍️ Revisad las letras: a veces cambia una palabra o se come una tilde.</div>
 
