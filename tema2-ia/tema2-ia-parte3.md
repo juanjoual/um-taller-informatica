@@ -214,14 +214,6 @@ Las apps
 
 ---
 
-<!-- _class: pregunta -->
-
-# ¿Con qué app haríais la felicitación de Navidad?
-
-¿ChatGPT, Gemini, WhatsApp…? Cada una dibuja con un modelo distinto.
-
----
-
 # ¿Qué modelo dibuja en cada app?
 
 <div class="rejilla-3 compacta">
@@ -385,7 +377,7 @@ Las apps
 <div class="burbuja yo">Igual, pero al atardecer</div>
 <div class="burbuja yo">Añade abajo «Feliz Navidad, familia Martínez»</div>
 </div>
-<div class="tarjeta sol"><span class="ico">💬</span><b>Como con una persona</b>Una petición cada vez y decid qué se queda igual. No hace falta empezar de cero: sigue en la misma conversación.</div>
+<div class="tarjeta sol"><span class="ico">💬</span><b>Igual que una persona</b><br>Le vamos haciendo peticiones y pidiendo cambios. No hace falta empezar de cero, podéis seguir en la misma conversación.</div>
 </div>
 <div class="aviso">✍️ Revisad las letras: a veces cambia una palabra o se come una tilde.</div>
 
