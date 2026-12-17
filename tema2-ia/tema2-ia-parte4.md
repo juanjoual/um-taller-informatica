@@ -4,7 +4,7 @@ theme: ual
 lang: es
 size: 16:9
 paginate: true
-title: Tema 2 · Inteligencia artificial · Parte 4 · Los riesgos, y cómo defendernos
+title: Tema 2 · Inteligencia artificial · Parte 4 · Riesgos de la IA
 description: Universidad de Mayores · Universidad de Almería · Taller de Informática
 header: 'Tema 2 · Inteligencia artificial · Parte 4'
 footer: 'Taller de Informática · Universidad de Mayores · UAL'
@@ -25,13 +25,13 @@ footer: 'Taller de Informática · Universidad de Mayores · UAL'
 <!-- _header: '' -->
 <!-- _footer: '' -->
 
-Taller de Informática · Tema 2
+Parte 4
 
-# Inteligencia artificial
+## Tema 2 · Inteligencia artificial
 
-## Parte 4 · Los riesgos, y cómo defendernos
+# Riesgos de la IA
 
-Universidad de Mayores · Universidad de Almería
+Taller de Informática · Universidad de Mayores · Universidad de Almería
 
 ---
 

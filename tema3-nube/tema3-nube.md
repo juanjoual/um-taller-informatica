@@ -4,7 +4,7 @@ theme: ual
 lang: es
 size: 16:9
 paginate: true
-title: Tema 3 · La nube
+title: Tema 3 · La nube · Introducción a la nube
 description: Universidad de Mayores · Universidad de Almería · Taller de Informática
 header: 'Tema 3 · La nube'
 footer: 'Taller de Informática · Universidad de Mayores · UAL'
@@ -50,11 +50,11 @@ table.servicios img { height: 28px; vertical-align: -5px; margin-right: 8px; }
 <!-- _header: '' -->
 <!-- _footer: '' -->
 
-Taller de Informática · Tema 3
+Taller de Informática
 
-# La nube
+## Tema 3 · La nube
 
-## Qué es, vuestras fotos a salvo y los papeles de casa
+# Introducción a la nube
 
 Universidad de Mayores · Universidad de Almería
 
@@ -298,10 +298,10 @@ Votad: sí, no o depende.
 # Cuando no basta: los planes de pago
 
 <div class="rejilla-2">
-<div class="tarjeta"><b><img src="img/logo-google.png" style="height:34px;vertical-align:-6px;margin-right:10px">Google One</b>100 GB: 1,99&nbsp;€ al mes<br>2 TB: 9,99&nbsp;€ al mes<br><small>Se puede compartir con hasta 5 familiares</small></div>
-<div class="tarjeta tinta"><b><img src="img/logo-apple.png" style="height:34px;vertical-align:-6px;margin-right:10px">iCloud+</b>50 GB: 0,99&nbsp;€ al mes<br>200 GB: 2,99&nbsp;€ al mes<br><small>También se puede compartir en familia</small></div>
+<div class="tarjeta"><b><img src="img/logo-google.png" style="height:34px;vertical-align:-6px;margin-right:10px">Google One</b>100 GB: 1,99&nbsp;€ al mes<br>400 GB: 4,99&nbsp;€ al mes<br>2 TB: 9,99&nbsp;€ al mes<br><small>Los dos grandes, con más Gemini. Y en familia</small></div>
+<div class="tarjeta tinta"><b><img src="img/logo-apple.png" style="height:34px;vertical-align:-6px;margin-right:10px">iCloud+</b>50 GB: 0,99&nbsp;€ al mes<br>200 GB: 2,99&nbsp;€ al mes<br>2 TB: 9,99&nbsp;€ al mes<br><small>También se puede compartir en familia</small></div>
 </div>
-<div class="aviso">💡 Antes de pagar, mirad qué ocupa el espacio: a menudo son vídeos repetidos o correos con adjuntos enormes.</div>
+<div class="aviso">💡 Antes de pagar, mirad qué ocupa: suelen ser vídeos o adjuntos enormes.</div>
 <div class="credito">Precios en España con impuestos · one.google.com y support.apple.com · diciembre de 2026</div>
 
 ---
@@ -393,7 +393,7 @@ Primero en la memoria del móvil, luego en la nube.
 <li>Tocad <strong>iCloud</strong> y mirad la barra de colores</li>
 </ol></div>
 </div>
-<div class="aviso">✍️ Apuntadlo en la ficha: lo volveremos a mirar al final del tema.</div>
+<div class="aviso">✍️ Apuntadlo en un papel: lo volveremos a mirar al final del tema.</div>
 
 ---
 
@@ -483,10 +483,10 @@ Primero en la memoria del móvil, luego en la nube.
 # La calidad de la copia
 
 <div class="rejilla-2">
-<div class="tarjeta sol"><span class="ico">🪶</span><b>Ahorro de espacio</b>Guarda las fotos un poco comprimidas. Se ven igual de bien en el móvil y en la tele, y ocupan menos.</div>
+<div class="tarjeta sol"><span class="ico">🪶</span><b>Ahorro de almacenamiento</b>Guarda las fotos un poco comprimidas. Se ven igual de bien en el móvil y en la tele, y ocupan menos.</div>
 <div class="tarjeta"><span class="ico">💎</span><b>Calidad original</b>Tal cual las hizo el móvil. Solo hace falta si vais a imprimirlas en grande.</div>
 </div>
-<div class="aviso">💡 Para casi todos, <strong>Ahorro de espacio</strong>: los 15 GB duran mucho más. Está en Google Fotos <span class="ruta">›</span> Ajustes <span class="ruta">›</span> Copia de seguridad.</div>
+<div class="aviso">💡 Para casi todos, <strong>Ahorro de almacenamiento</strong>: los 15 GB duran mucho más. Está en Google Fotos <span class="ruta">›</span> Ajustes <span class="ruta">›</span> Copia de seguridad.</div>
 
 ---
 
@@ -501,12 +501,12 @@ Primero en la memoria del móvil, luego en la nube.
 </ol></div>
 <div class="tarjeta ios"><div class="sistema"><img src="img/logo-apple.png">iPhone</div>
 <ol>
-<li>Abrid <strong>Ajustes</strong> <span class="ruta">›</span> <strong>Apps</strong> <span class="ruta">›</span> <strong>Fotos</strong></li>
-<li>Elegid <strong>Optimizar almacenamiento</strong></li>
-<li>El iPhone guarda versiones ligeras y las grandes, en iCloud</li>
+<li>Abrid <strong>Ajustes</strong> <span class="ruta">›</span> <strong>vuestro nombre</strong> <span class="ruta">›</span> <strong>iCloud</strong> <span class="ruta">›</span> <strong>Fotos</strong></li>
+<li>Elegid <strong>Optimizar almacenamiento del iPhone</strong></li>
+<li>Las fotos grandes quedan <strong>en iCloud</strong></li>
 </ol></div>
 </div>
-<div class="aviso">🧹 Esto sí es seguro: las fotos siguen en la nube y las veis igual. Lo que no hay que hacer es borrarlas a mano.</div>
+<div class="aviso">🧹 Es seguro: siguen en la nube. Lo peligroso es borrarlas a mano.</div>
 
 ---
 
@@ -834,7 +834,7 @@ Probad ahora, bajando con el dedo. Que alguien cuente el tiempo.
 
 <div class="rejilla-3 compacta">
 <div class="tarjeta"><span class="ico">📁</span><b>1 · Una carpeta</b>«Papeles de casa», en el Drive de la UAL</div>
-<div class="tarjeta sol"><span class="ico">📄</span><b>2 · Escanead</b>La carta que os damos en clase</div>
+<div class="tarjeta sol"><span class="ico">📄</span><b>2 · Escanead</b>La factura de la luz del tema 2</div>
 <div class="tarjeta tinta"><span class="ico">🏷️</span><b>3 · Un buen nombre</b>Qué es y de qué fecha</div>
 <div class="tarjeta alerta"><span class="ico">🔍</span><b>4 · Buscadla</b>Por una palabra que salga dentro</div>
 <div class="tarjeta"><span class="ico">🤖</span><b>5 · Gemini</b>Que os la explique en sencillo</div>

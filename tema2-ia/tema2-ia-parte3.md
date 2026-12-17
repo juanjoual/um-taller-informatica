@@ -4,7 +4,7 @@ theme: ual
 lang: es
 size: 16:9
 paginate: true
-title: Tema 2 · Inteligencia artificial · Parte 3 · Vuestras fotos y vídeos, con Gemini
+title: Tema 2 · Inteligencia artificial · Parte 3 · Creación de fotos y vídeos
 description: Universidad de Mayores · Universidad de Almería · Taller de Informática
 header: 'Tema 2 · Inteligencia artificial · Parte 3'
 footer: 'Taller de Informática · Universidad de Mayores · UAL'
@@ -35,13 +35,13 @@ footer: 'Taller de Informática · Universidad de Mayores · UAL'
 <!-- _header: '' -->
 <!-- _footer: '' -->
 
-Taller de Informática · Tema 2
+Parte 3
 
-# Inteligencia artificial
+## Tema 2 · Inteligencia artificial
 
-## Parte 3 · Vuestras fotos y vídeos, con Gemini
+# Creación de fotos y vídeos
 
-Universidad de Mayores · Universidad de Almería
+Taller de Informática · Universidad de Mayores · Universidad de Almería
 
 ---
 
@@ -643,6 +643,6 @@ Tema 2 · Inteligencia artificial
 
 # ¡Gracias!
 
-## En la parte 4: los riesgos, y cómo defendernos
+## En la parte 4: riesgos de la IA
 
 **Para casa:** terminad vuestra postal de Navidad y mandádsela a quien se la habéis hecho.

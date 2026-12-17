@@ -58,7 +58,7 @@ Se activan con `<!-- _class: nombre -->` al principio de la diapositiva.
 | Clase | Para qué |
 |---|---|
 | *(ninguna)* | Contenido normal: título, viñetas, tablas, citas |
-| `portada` | Portada azul. El primer párrafo se convierte en etiqueta |
+| `portada` | Portada azul. El primer párrafo se convierte en etiqueta. Un `##` antes del `#` se ve como sobretítulo grande (tema de una parte) |
 | `modulo` | Separador de tema o de parte: `# I` (numeral) + `## Título` |
 | `pregunta` | Pregunta o idea fuerza a pantalla completa, fondo oscuro |
 | `pasos` | Lista numerada en tarjetas 2×2 (instrucciones) |

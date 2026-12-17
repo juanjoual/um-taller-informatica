@@ -46,13 +46,13 @@ footer: 'Taller de Informática · Universidad de Mayores · UAL'
 <!-- _header: '' -->
 <!-- _footer: '' -->
 
-Taller de Informática · Tema 2
+Parte 2
 
-# Inteligencia artificial
+## Tema 2 · Inteligencia artificial
 
-## Parte 2 · Modelos y manos a la obra
+# Modelos y manos a la obra
 
-Universidad de Mayores · Universidad de Almería
+Taller de Informática · Universidad de Mayores · Universidad de Almería
 
 ---
 
@@ -721,6 +721,6 @@ Tema 2 · Inteligencia artificial
 
 # ¡Gracias!
 
-## En la parte 3: vuestras fotos y vídeos, con Gemini
+## En la parte 3: creación de fotos y vídeos
 
 **Para casa:** entrad en Gemini con vuestra cuenta de la UAL y pedidle ayuda con un papel de casa.

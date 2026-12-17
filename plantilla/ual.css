@@ -227,6 +227,16 @@ section.portada footer,
 section.cierre footer { color: var(--ual-claro); border-top-color: rgba(255,255,255,.25); left: 96px; }
 section.portada::after,
 section.cierre::after { display: none; }
+/* Sobretítulo: un ## ANTES del # (p. ej. «## Tema 2 · Inteligencia artificial» y luego «# Riesgos de la IA»)
+   se ve grande encima del título. Para las partes de un tema: cada portada se distingue por su título. */
+section.portada > h2:has(+ h1) {
+  font-size: 44px;
+  font-weight: 800;
+  max-width: none;
+  margin: 0 0 4px;
+}
+section.portada > h2:has(+ h1) + h1 { max-width: none; }
+
 /* Etiqueta superior: un párrafo en MAYÚSCULAS antes del título → p:first-of-type */
 section.portada > p:first-of-type,
 section.cierre > p:first-of-type {

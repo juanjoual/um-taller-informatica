@@ -14,13 +14,13 @@ footer: 'Taller de Informática · Universidad de Mayores · UAL'
 <!-- _header: '' -->
 <!-- _footer: '' -->
 
-Taller de Informática · Tema 2
+Parte 1
 
-# Inteligencia artificial
+## Tema 2 · Inteligencia artificial
 
-## Parte 1 · Qué es la IA y cómo funciona
+# Qué es la IA y cómo funciona
 
-Universidad de Mayores · Universidad de Almería
+Taller de Informática · Universidad de Mayores · Universidad de Almería
 
 ---
 
