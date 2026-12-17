@@ -4,7 +4,7 @@ theme: ual
 lang: es
 size: 16:9
 paginate: true
-title: 'Bienvenida'
+title: 'Bienvenida al taller'
 description: 'Taller de Informática'
 header: 'Taller de Informática'
 footer: 'Taller de Informática · Universidad de Mayores · UAL'
@@ -140,11 +140,13 @@ table.cuentas td.no { color: var(--alerta); font-weight: 900; }
 <!-- _footer: '' -->
 <!-- _paginate: false -->
 
+Taller de Informática
+
+## Tema 1 · Bienvenida
+
+# Bienvenida al taller
+
 Universidad de Mayores · Universidad de Almería
-
-# Bienvenida
-
-## Taller de Informática
 
 ---
 

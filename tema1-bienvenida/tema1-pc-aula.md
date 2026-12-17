@@ -109,11 +109,13 @@ section.pasos ol > li { font-size: 0.86em; }
 <!-- _footer: '' -->
 <!-- _paginate: false -->
 
-Universidad de Mayores · Universidad de Almería
+Taller de Informática
+
+## Tema 1 · Bienvenida
 
 # El ordenador del aula
 
-## Lo básico para moverse por internet y entrar en tu cuenta
+Universidad de Mayores · Universidad de Almería
 
 ---
 

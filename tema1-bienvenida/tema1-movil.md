@@ -84,11 +84,13 @@ table.equivale td:first-child { font-weight: 800; color: var(--ual-tinta); width
 <!-- _footer: '' -->
 <!-- _paginate: false -->
 
-Universidad de Mayores · Universidad de Almería
+Taller de Informática
+
+## Tema 1 · Bienvenida
 
 # Primeros pasos en el móvil
 
-## Tu cuenta de la UAL, Gemini y hablar con él. En Android y en iPhone
+Universidad de Mayores · Universidad de Almería
 
 ---
 

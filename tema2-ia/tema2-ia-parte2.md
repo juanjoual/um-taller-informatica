@@ -46,13 +46,13 @@ footer: 'Taller de Informática · Universidad de Mayores · UAL'
 <!-- _header: '' -->
 <!-- _footer: '' -->
 
-Parte 2
+Taller de Informática
 
-## Tema 2 · Inteligencia artificial
+## Tema 2 · Inteligencia artificial · Parte 2
 
 # Modelos y manos a la obra
 
-Taller de Informática · Universidad de Mayores · Universidad de Almería
+Universidad de Mayores · Universidad de Almería
 
 ---
 

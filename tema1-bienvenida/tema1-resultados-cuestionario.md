@@ -4,7 +4,7 @@ theme: ual
 lang: es
 size: 16:9
 paginate: true
-title: 'Resultados del cuestionario inicial'
+title: 'Resultados del cuestionario'
 description: 'Taller de Informática'
 header: 'Resultados del cuestionario inicial'
 footer: 'Taller de Informática · Universidad de Mayores · UAL'
@@ -62,11 +62,13 @@ footer: 'Taller de Informática · Universidad de Mayores · UAL'
 <!-- _footer: '' -->
 <!-- _paginate: false -->
 
-Tema 1 · Bienvenida
+Taller de Informática
 
-# Resultados del cuestionario inicial
+## Tema 1 · Bienvenida
 
-## ¡Muchas gracias por vuestras respuestas!
+# Resultados del cuestionario
+
+Universidad de Mayores · Universidad de Almería
 
 ---
 
